@@ -275,6 +275,17 @@ body {
     box-shadow: -6px 6px 0px #e60000;
         }
 
+        #form-message {
+    margin-top: 14px;
+    font-weight: 500;
+    color: #00b894;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+}
+
+#form-message.is-hiding {
+    opacity: 0;
+}
         label {
             display: block;
             margin: 12px 0 5px;

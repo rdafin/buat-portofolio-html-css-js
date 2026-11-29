@@ -21,6 +21,7 @@
     <title>Portfolio | dafinrmdhn_</title>
 </head>
 
+
 <body>
     <!-- Scroll to top -->
     <div class="scroll-up">
@@ -178,38 +179,37 @@
             </table>
         </section>
 
-        <!-- CONTACT SECTION -->
-        <section id="contact">
-            <h2 class="border-contact">Hubungi Saya</h2>
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2 class="border-contact">Hubungi Saya</h2>
 
-            <form action="#" method="post">
+    <form id="contact-form" action="#" method="post">
+        <label for="nama">Nama</label>
+        <input type="text"
+               id="nama"
+               name="nama"
+               placeholder="Masukkan nama Anda"
+               required>
 
-                <label for="nama">Nama</label>
-                <input type="text"
-                       id="nama"
-                       name="nama"
-                       placeholder="Masukkan nama Anda"
-                       required>
+        <label for="email">Email</label>
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Masukkan email Anda"
+               required>
 
-                <label for="email">Email</label>
-                <input type="email"
-                       id="email"
-                       name="email"
-                       placeholder="Masukkan email Anda"
-                       required>
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan"
+                  name="pesan"
+                  rows="5"
+                  placeholder="Tulis pesan Anda"
+                  required></textarea>
 
-                <label for="pesan">Pesan</label>
-                <textarea id="pesan"
-                          name="pesan"
-                          rows="5"
-                          placeholder="Tulis pesan Anda"
-                          required></textarea>
+        <button type="submit">KIRIM PESAN</button>
+    </form>
 
-                <button type="submit">KIRIM PESAN</button>
-
-            </form>
-        </section>
-
+    <p id="form-message" aria-live="polite"></p>
+</section>
     </main>
 
     <!-- FOOTER -->
@@ -220,7 +220,34 @@
         </p>
         <p>Built with HTML & CSS | HITLAB Web Development</p>
     </footer>
-    
 
+    <script src="script.js"></script>
+
+    <script>
+const contactForm = document.getElementById("contact-form");
+const namaInput = document.getElementById("nama");
+const formMessage = document.getElementById("form-message");
+
+let messageTimeout;
+
+if (contactForm && namaInput && formMessage) {
+    contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const nama = namaInput.value.trim();
+        formMessage.textContent = `Halo ${nama}, pesan kamu berhasil terkirim!`;
+        formMessage.classList.remove("is-hiding");
+
+        contactForm.reset();
+
+        clearTimeout(messageTimeout);
+        messageTimeout = setTimeout(function () {
+            formMessage.textContent = "";
+            formMessage.classList.remove("is-hiding");
+        }, 2000); // hilang setelah 2 detik (2000 ms)
+    });
+}
+    </script>
+    
 </body>
 </html>
