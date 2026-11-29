@@ -3,16 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Pribadi</title>
-</head>
-<body>
 
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+    <!-- Fonts Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>Portfolio | dafinrmdhn_</title>
+</head>
+
+<body>
+    <!-- Scroll to top -->
+    <div class="scroll-up">
+        <a href="#">
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+    </div>
+    <!-- Scroll to top -->
+    
+    <!-- HEADER -->
     <header>
-        <h1>Dafin Rizki Ramadhan</h1>
-        <nav aria-label="Navigasi Utama">
+        <h2>dafinrmdhn_</h2>
+
+        <nav>
             <ul>
-                <li><a href="#beranda">Beranda</a></li>
-                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#projects">Proyek</a></li>
                 <li><a href="#skills">Skill</a></li>
                 <li><a href="#contact">Kontak</a></li>
             </ul>
@@ -21,29 +46,181 @@
 
     <main>
 
-        <section id="hero">
-            <img src="profil.jpg" alt="Foto Profil Anda">
-            <h2>Dafin Hitlab</h2>
-            <p>Mahasiswa uin jkt</p>
+        <!-- HERO SECTION -->
+        <section id="home">
+
+            <div class="hero-text">
+                <h1>Hai, Saya <span id="element"></span>
+                </h1>
+
+                <h3>Future Web Development And Designer
+                </h3>
+
+                <h4 class="red">TENTANG SAYA</h4>
+
+                <div class="about-card">
+                    Halo, saya Dafin Rizki Ramadhan.
+                    Saya merupakan mahasiswa UIN Jakarta prodi sistem informasi
+                    yang memiliki ketertarikan di bidang teknologi informasi
+                    dan pengembangan website.
+
+                    Saya bergabung dengan HITLAB Web Development
+                    untuk belajar membangun website dari dasar.
+                    Motivasi saya adalah mengembangkan kemampuan
+                    programming dan menciptakan karya digital
+                    yang bermanfaat.
+                </div>
+
+                <!-- JS -->
+                 <script src="script.js"></script>
+                 
+                 <!-- Typed Js -->
+                <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+                 <script>
+                var typed = new Typed('#element', {
+                strings: ["Dafin", "Rizki", "Ramadhan"],
+                typeSpeed: 300,
+                loop: true,
+                backSpeed: 100,
+                showCursor: false,
+                backDelay: 1000,
+                 });
+                </script>
+
+<div class="social">
+    <a href="https://www.tiktok.com/in/@dafinrmdhn_"
+       target="_blank">TT</a>
+
+    <a href="https://github.com/rdafin"
+       target="_blank">GH</a>
+
+    <a href="https://instagram.com/dafinrmdhn_"
+       target="_blank">IG</a>
+
+    <a href="https://wa.me/6282125100674"
+       target="_blank">WA</a>
+</div>
+
+            </div>
+
+            <div>
+                <img src="images/profile.jpg.jpeg"
+                     alt="Foto Profil Dafin"
+                     class="profile">
+            </div>
+
         </section>
 
-        <section id="about">
-            <h2>Tentang Saya</h2
-            <p>Halo, saya Dafin Rizki Ramadhan. Saya merupakan mahasiswa yang memiliki ketertarikan di bidang teknologi informasi dan pengembangan website. Saya bergabung dengan HITLAB Web Development untuk belajar membangun website dari dasar. Motivasi saya adalah mengembangkan kemampuan programming dan menciptakan karya digital yang bermanfaat.
-                </p>
-                <p>
-                    <label for="email">rdafin22@gmail.com</label>
-                    <input type="email" id="email" name="email" required>
-                </p>
-                <p>
-                    <label for="pesan">Pesan</label>
-                    <textarea id="pesan" name="pesan" required></textarea>
-                </p>
-                <button type="submit">Submit</button>
+<!-- PROJECTS SECTION -->
+<section id="projects">
+    <h2 class="border">Proyek</h2>
+
+    <div class="projects-grid">
+        <article class="project-card">
+            <h3 class="red">Landing Page HITLAB</h3>
+            <p>Halaman profil dan pengenalan program belajar pengembangan web dasar menggunakan HTML dan CSS.</p>
+            <a href="https://github.com/rdafin" target="_blank" rel="noopener noreferrer">Lihat Proyek →</a>
+        </article>
+
+        <article class="project-card">
+            <h3 class="red">Kalkulator Interaktif</h3>
+            <p>Aplikasi web sederhana untuk operasi hitung dasar dengan manipulasi DOM menggunakan JavaScript.</p>
+            <a href="https://github.com/rdafin" target="_blank" rel="noopener noreferrer">Lihat Proyek →</a>
+        </article>
+
+        <article class="project-card">
+            <h3 class="red">To-Do List Catatan</h3>
+            <p>Daftar tugas harian untuk menambah, menandai selesai, dan menghapus catatan secara langsung di browser.</p>
+            <a href="https://github.com/rdafin" target="_blank" rel="noopener noreferrer">Lihat Proyek →</a>
+        </article>
+    </div>
+</section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+            <h2 class="border-skill">Skill</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Skill</th>
+                        <th>Tingkat Kemahiran</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>HTML</td>
+                        <td>Basic</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>CSS</td>
+                        <td>Basic</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>JavaScript</td>
+                        <td>Basic</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Git & GitHub</td>
+                        <td>Basic</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2 class="border-contact">Hubungi Saya</h2>
+
+            <form action="#" method="post">
+
+                <label for="nama">Nama</label>
+                <input type="text"
+                       id="nama"
+                       name="nama"
+                       placeholder="Masukkan nama Anda"
+                       required>
+
+                <label for="email">Email</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Masukkan email Anda"
+                       required>
+
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan"
+                          name="pesan"
+                          rows="5"
+                          placeholder="Tulis pesan Anda"
+                          required></textarea>
+
+                <button type="submit">KIRIM PESAN</button>
+
             </form>
         </section>
 
     </main>
 
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Dafinrmdhn_SI
+        <p>
+            &copy; 2026 Dafin Rizki Ramadhan.
+            All Rights Reserved.
+        </p>
+        <p>Built with HTML & CSS | HITLAB Web Development</p>
+    </footer>
+    
+
+</body>
+</html>
